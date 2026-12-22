@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Soft-CEM | Model-Based Imitation Learning for Monocular Navigation</title>
-  <meta name="description" content="With one camera, Soft-CEM uses two seconds of observations to plan around obstacles. See how it compares with MonoMPC, FlowNav and CARE. Under review.">
+  <title>Differentiable-CEM | Model-Based Imitation Learning for Monocular Navigation</title>
+  <meta name="description" content="With one camera, Differentiable-CEM uses two seconds of observations to plan around obstacles. See how it compares with MonoMPC, FlowNav and CARE. Under review.">
   <meta name="author" content="Basant Sharma, Prajyot Jadhav, Saqi Hussain Kalan, Arun Kumar Singh">
   <meta name="theme-color" content="#13213b">
-  <link rel="canonical" href="https://basant1861.github.io/Soft-CEM-website/">
+  <link rel="canonical" href="https://basant1861.github.io/Differentiable-CEM/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Soft-CEM — Learning to plan with a single camera">
-  <meta property="og:description" content="With one camera, Soft-CEM uses two seconds of observations to plan around obstacles. See how it compares with MonoMPC, FlowNav and CARE. Under review.">
-  <meta property="og:url" content="https://basant1861.github.io/Soft-CEM-website/">
-  <meta property="og:image" content="https://basant1861.github.io/Soft-CEM-website/static/images/social-preview.png">
+  <meta property="og:title" content="Differentiable-CEM — Learning to plan with a single camera">
+  <meta property="og:description" content="With one camera, Differentiable-CEM uses two seconds of observations to plan around obstacles. See how it compares with MonoMPC, FlowNav and CARE. Under review.">
+  <meta property="og:url" content="https://basant1861.github.io/Differentiable-CEM/">
+  <meta property="og:image" content="https://basant1861.github.io/Differentiable-CEM/static/images/social-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Soft-CEM, Model-Based Imitation Learning For Monocular Vision-Based Navigation. Under review.">
+  <meta property="og:image:alt" content="Differentiable-CEM, Model-Based Imitation Learning For Monocular Vision-Based Navigation. Under review.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="citation_title" content="Model-Based Imitation Learning For Monocular Vision-Based Navigation">
   <meta name="citation_author" content="Sharma, Basant">
@@ -25,10 +25,10 @@
   <meta name="citation_arxiv_id" content="2611.10635">
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.10635">
   <link rel="icon" href="static/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="static/css/site.css?v=c4e6403c8217">
+  <link rel="stylesheet" href="static/css/site.css?v=31292f62bbb4">
   <link rel="stylesheet" href="static/css/interactions.css?v=a568481944f3">
-  <link rel="stylesheet" href="static/css/benchmarks.css?v=c101439b6942">
-  <script defer src="static/js/benchmarks.js?v=f59ed1a7d809"></script>
+  <link rel="stylesheet" href="static/css/benchmarks.css?v=3b49bbdf7b5c">
+  <script defer src="static/js/benchmarks.js?v=51078b8419b8"></script>
   <script defer src="static/js/site.js?v=696561f08053"></script>
 </head>
 <body>
@@ -36,7 +36,7 @@
   <header class="site-header">
     <nav class="container nav-wrap" aria-label="Main navigation">
       <a class="brand" href="index.html">
-        <img src="static/images/favicon.svg" width="32" height="32" alt="">Soft-CEM
+        <img src="static/images/favicon.svg" width="32" height="32" alt="">Differentiable-CEM
       </a>
       <div class="nav-links" id="section-navigation">
         <a data-section href="#overview">Overview</a>
@@ -48,10 +48,10 @@
       </div>
       <div class="nav-actions">
         <details class="project-switcher">
-          <summary>Our papers <svg class="icon icon-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <summary aria-label="Our papers"><span>Our papers</span> <svg class="icon icon-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary>
           <div class="project-menu">
             <a href="index.html" aria-current="page">
-              <strong>Soft-CEM</strong><small>Learning to plan from demonstrations</small><span>Under review</span>
+              <strong>Differentiable-CEM</strong><small>Learning to plan from demonstrations</small><span>Under review</span>
             </a>
             <a href="monompc/index.html">
               <strong>MonoMPC</strong><small>Learning collision risk from one image</small><span>IEEE RA-L · 2026</span>
@@ -59,7 +59,7 @@
           </div>
         </details>
         <div class="repo-link">
-          <a href="https://github.com/Basant1861/Soft-CEM" aria-describedby="code-status"><svg class="icon icon-github" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.15.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.26.45-2.29 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> GitHub <svg class="icon icon-link" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 17 18 6 M8 6h10v10"/></svg></a>
+          <a href="https://github.com/Basant1861/DiffCEM" aria-describedby="code-status"><svg class="icon icon-github" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.15.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.26.45-2.29 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> GitHub <svg class="icon icon-link" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 17 18 6 M8 6h10v10"/></svg></a>
           <small id="code-status">Code coming soon</small>
         </div>
         <button class="nav-toggle" type="button" aria-controls="section-navigation" aria-expanded="false" aria-label="Open section navigation"><svg class="icon icon-menu" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -72,9 +72,9 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="status">Under review</p>
-          <h1 id="paper-title">Soft-CEM</h1>
+          <h1 id="paper-title" class="method-title">Differentiable-CEM</h1>
           <p class="paper-subtitle">Model-Based Imitation Learning For Monocular Vision-Based Navigation</p>
-          <p class="hero-intro">Soft-CEM learns from driving demonstrations to plan around obstacles, even after they leave the camera’s view.</p>
+          <p class="hero-intro">Differentiable-CEM learns from driving demonstrations to plan around obstacles, even after they leave the camera’s view.</p>
           <p class="authors"><span>Basant Sharma</span> <span>Prajyot Jadhav</span> <span>Saqi Hussain Kalan</span> <span>Arun Kumar Singh</span></p>
           <p class="affiliations">Institute of Technology, University of Tartu, Estonia</p>
           <div class="resource-links">
@@ -85,11 +85,11 @@
         </div>
         <figure id="video" class="hero-media">
           <div class="video-frame teaser-player">
-            <video width="1920" height="1080" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Soft-CEM presentation and navigation trials" aria-describedby="presentation-caption">
+            <video width="1920" height="1080" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Differentiable-CEM presentation and navigation trials" aria-describedby="presentation-caption">
               <source src="static/videos/soft-cem-presentation.mp4" type="video/mp4">
               <a href="static/videos/soft-cem-presentation.mp4">Open presentation</a>
             </video>
-            <button type="button" class="play-cover" aria-label="Play the full Soft-CEM presentation, 2 minutes 50 seconds" hidden>
+            <button type="button" class="play-cover" aria-label="Play the full Differentiable-CEM presentation, 2 minutes 50 seconds" hidden>
               <span class="play-icon"><svg class="icon icon-play" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" d="M6 4.8a1.2 1.2 0 0 1 1.8-1.04l12 7.2a1.2 1.2 0 0 1 0 2.08l-12 7.2A1.2 1.2 0 0 1 6 19.2Z"/></svg></span><span>Watch presentation</span><span class="runtime">2:50</span>
             </button>
           </div>
@@ -105,7 +105,7 @@
           </figcaption>
         </figure>
       </div>
-      <dl class="container metrics-strip" aria-label="Selected Soft-CEM results">
+      <dl class="container metrics-strip" aria-label="Selected Differentiable-CEM results">
         <div>
           <dt>Runs with a collision</dt>
           <dd class="metric-value">0 <span>of 30</span></dd>
@@ -131,7 +131,7 @@
             <p class="eyebrow">Monocular navigation</p>
             <h2>When a box leaves the frame</h2>
             <p>As the robot turns, a box can disappear from view while it’s still close enough to hit. In this example, the proposed path passes just <strong>11.5 cm</strong> from the box. The planner’s clearance threshold is <strong>35 cm</strong>.</p>
-            <p><a href="monompc/index.html">MonoMPC</a> judged the path safe from the latest image. Soft-CEM used the previous two seconds of observations to flag the risk.</p>
+            <p><a href="monompc/index.html">MonoMPC</a> judged the path safe from the latest image. Differentiable-CEM used the previous two seconds of observations to flag the risk.</p>
           </div>
           <figure class="figure-panel">
             <img src="static/images/history.png" width="1508" height="680" alt="Three views of the estimated obstacle positions show a box leaving the camera’s field of view beside a proposed path." loading="lazy">
@@ -152,7 +152,7 @@
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Method</p>
-          <h2>How Soft-CEM chooses a path</h2>
+          <h2>Choosing a path with <span class="no-break">Differentiable-CEM</span></h2>
           <p>The robot plans five seconds ahead. A policy trained on demonstrations decides which motions to try first and how to weigh progress toward the goal against collision risk.</p>
         </div>
         <figure class="figure-panel" id="architecture-overview">
@@ -168,7 +168,7 @@
           <section id="panel-planning" class="tab-panel" role="tabpanel" aria-labelledby="tab-planning" tabindex="0">
             <h3>Learning which motions to try</h3>
             <p>Each candidate specifies 50 pairs of forward and angular velocities. In each round, the cross-entropy method (CEM) samples 20 candidates and includes the current mean as a reference. Lower-cost candidates have more influence on the next round.</p>
-            <p>Soft-CEM learns the initial distribution, the cost weights and a temperature that controls how strongly the planner favors the best candidates. During training, the difference between the planned path and the expert’s path guides the policy through all five rounds.</p>
+            <p>Differentiable-CEM learns the initial distribution, the cost weights and a temperature that controls how strongly the planner favors the best candidates. During training, the difference between the planned path and the expert’s path guides the policy through all five rounds.</p>
             <figure class="figure-panel">
               <img src="static/images/soft-cem-pipeline.png" width="2400" height="552" alt="Policy training connects camera observations and the goal to candidate trajectories, risk scores and imitation losses." loading="lazy">
               <figcaption>The policy learns from expert motion and collision risk. Training keeps the depth estimator and collision model fixed.</figcaption>
@@ -197,7 +197,7 @@
         <div class="heading-row">
           <div class="section-heading">
             <p class="eyebrow">Navigation trials</p>
-            <h2>Soft-CEM and MonoMPC</h2>
+            <h2><span class="no-break">Differentiable-CEM</span> and MonoMPC</h2>
             <p>A Clearpath Jackal navigated three layouts of cardboard boxes using one forward-facing RGB camera. We also tested <a href="#baselines">FlowNav and CARE</a> in separate corridor trials.</p>
           </div>
           <a class="text-link" href="videos/index.html">Video library <svg class="icon icon-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
@@ -220,10 +220,10 @@
             <h3 class="panel-label">Corridor</h3>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1448 / 1776">
-                <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>7%</b> collisions · <b>0.77</b> m/s</span></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>7%</b> collisions · <b>0.77</b> m/s</span></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Soft-CEM · Corridor, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Differentiable-CEM · Corridor, Third person">
                       <source src="static/videos/corridor-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem.mp4">Open video</a>
                     </video>
@@ -232,7 +232,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Soft-CEM · Corridor, RViz">
+                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Corridor, RViz">
                       <source src="static/videos/corridor-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -267,10 +267,10 @@
             <h3 class="panel-label">Grid-Easy</h3>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1396 / 1558">
-                <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>3%</b> collisions · <b>0.81</b> m/s</span></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>3%</b> collisions · <b>0.81</b> m/s</span></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/grid-easy-soft-cem.jpg" aria-label="Soft-CEM · Grid-Easy run 3, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/grid-easy-soft-cem.jpg" aria-label="Differentiable-CEM · Grid-Easy run 3, Third person">
                       <source src="static/videos/grid-easy-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/grid-easy-soft-cem.mp4">Open video</a>
                     </video>
@@ -279,7 +279,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1396" height="1558" controls playsinline preload="none" poster="static/images/grid-easy-soft-cem-rviz.jpg" aria-label="Soft-CEM · Grid-Easy run 3, RViz">
+                    <video width="1396" height="1558" controls playsinline preload="none" poster="static/images/grid-easy-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Grid-Easy run 3, RViz">
                       <source src="static/videos/grid-easy-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/grid-easy-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -314,10 +314,10 @@
             <h3 class="panel-label">Grid-Difficult</h3>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1774 / 1494">
-                <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>0%</b> collisions · <b>0.76</b> m/s</span></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>0%</b> collisions · <b>0.76</b> m/s</span></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/grid-difficult-soft-cem.jpg" aria-label="Soft-CEM · Grid-Difficult run 2, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/grid-difficult-soft-cem.jpg" aria-label="Differentiable-CEM · Grid-Difficult run 2, Third person">
                       <source src="static/videos/grid-difficult-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/grid-difficult-soft-cem.mp4">Open video</a>
                     </video>
@@ -326,7 +326,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1774" height="1494" controls playsinline preload="none" poster="static/images/grid-difficult-soft-cem-rviz.jpg" aria-label="Soft-CEM · Grid-Difficult run 2, RViz">
+                    <video width="1774" height="1494" controls playsinline preload="none" poster="static/images/grid-difficult-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Grid-Difficult run 2, RViz">
                       <source src="static/videos/grid-difficult-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/grid-difficult-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -368,12 +368,12 @@
         <div class="section-heading">
           <p class="eyebrow">Results</p>
           <h2>Fewer collisions at higher speeds</h2>
-          <p>Soft-CEM averaged more than twice the speed of MonoMPC in every layout. The largest difference in collision rate was in Grid-Difficult, where Soft-CEM recorded 0% and MonoMPC recorded 70%.</p>
+          <p>Differentiable-CEM averaged more than twice the speed of MonoMPC in every layout. The largest difference in collision rate was in Grid-Difficult, where Differentiable-CEM recorded 0% and MonoMPC recorded 70%.</p>
         </div>
-        <div aria-label="Collision rates: Corridor, Soft-CEM 7 percent and MonoMPC 37 percent; Grid-Easy, 3 and 23 percent; Grid-Difficult, 0 and 70 percent. All bars share a 0 to 100 percent scale." class="chart-grid" data-benchmark-explorer data-paper-url="https://arxiv.org/abs/2611.10635" role="img">
-        <div class="bar-chart"><h3>Corridor</h3><div class="bar-row"><span class="bar-label">Soft-CEM</span><div class="bar-track"><div class="bar-fill" style="width:7%"></div></div><span class="bar-value">7%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:37%"></div></div><span class="bar-value">37%</span></div></div>
-        <div class="bar-chart"><h3>Grid-Easy</h3><div class="bar-row"><span class="bar-label">Soft-CEM</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span class="bar-value">3%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:23%"></div></div><span class="bar-value">23%</span></div></div>
-        <div class="bar-chart"><h3>Grid-Difficult</h3><div class="bar-row"><span class="bar-label">Soft-CEM</span><div class="bar-track"><div class="bar-fill" style="width:0%;min-width:0"></div></div><span class="bar-value">0%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:70%"></div></div><span class="bar-value">70%</span></div></div>
+        <div aria-label="Collision rates: Corridor, Differentiable-CEM 7 percent and MonoMPC 37 percent; Grid-Easy, 3 and 23 percent; Grid-Difficult, 0 and 70 percent. All bars share a 0 to 100 percent scale." class="chart-grid" data-benchmark-explorer data-paper-url="https://arxiv.org/abs/2611.10635" role="img">
+        <div class="bar-chart"><h3>Corridor</h3><div class="bar-row"><span class="bar-label">Differentiable-CEM</span><div class="bar-track"><div class="bar-fill" style="width:7%"></div></div><span class="bar-value">7%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:37%"></div></div><span class="bar-value">37%</span></div></div>
+        <div class="bar-chart"><h3>Grid-Easy</h3><div class="bar-row"><span class="bar-label">Differentiable-CEM</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span class="bar-value">3%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:23%"></div></div><span class="bar-value">23%</span></div></div>
+        <div class="bar-chart"><h3>Grid-Difficult</h3><div class="bar-row"><span class="bar-label">Differentiable-CEM</span><div class="bar-track"><div class="bar-fill" style="width:0%;min-width:0"></div></div><span class="bar-value">0%</span></div><div class="bar-row"><span class="bar-label">MonoMPC</span><div class="bar-track"><div class="bar-fill baseline" style="width:70%"></div></div><span class="bar-value">70%</span></div></div>
         </div>
         <details class="detail-disclosure">
           <summary>Full results by layout and method</summary>
@@ -384,15 +384,15 @@
                 <tr><th scope="col">Environment</th><th scope="col">Method</th><th scope="col">Collision rate<br>(%)</th><th scope="col">Mean linear<br/>(m/s)</th><th scope="col">Mean peak linear<br/>(m/s)</th><th scope="col">Mean angular<br/>(rad/s)</th><th scope="col">Mean peak angular<br/>(rad/s)</th></tr>
               </thead>
               <tbody>
-                <tr class="ours"><th rowspan="2" scope="rowgroup">Corridor</th><td>Soft-CEM</td><td>7</td><td>0.77</td><td>1.00</td><td>0.26</td><td>0.82</td></tr>
+                <tr class="ours"><th rowspan="2" scope="rowgroup">Corridor</th><td>Differentiable-CEM</td><td>7</td><td>0.77</td><td>1.00</td><td>0.26</td><td>0.82</td></tr>
                 <tr><td>MonoMPC</td><td>37</td><td>0.28</td><td>0.86</td><td>0.39</td><td>0.93</td></tr>
               </tbody>
               <tbody>
-                <tr class="ours group-start"><th rowspan="2" scope="rowgroup">Grid-Easy</th><td>Soft-CEM</td><td>3</td><td>0.81</td><td>1.00</td><td>0.26</td><td>0.78</td></tr>
+                <tr class="ours group-start"><th rowspan="2" scope="rowgroup">Grid-Easy</th><td>Differentiable-CEM</td><td>3</td><td>0.81</td><td>1.00</td><td>0.26</td><td>0.78</td></tr>
                 <tr><td>MonoMPC</td><td>23</td><td>0.36</td><td>0.80</td><td>0.35</td><td>0.87</td></tr>
               </tbody>
               <tbody>
-                <tr class="ours group-start"><th rowspan="2" scope="rowgroup">Grid-Difficult</th><td>Soft-CEM</td><td>0</td><td>0.76</td><td>1.00</td><td>0.30</td><td>0.93</td></tr>
+                <tr class="ours group-start"><th rowspan="2" scope="rowgroup">Grid-Difficult</th><td>Differentiable-CEM</td><td>0</td><td>0.76</td><td>1.00</td><td>0.30</td><td>0.93</td></tr>
                 <tr><td>MonoMPC</td><td>70</td><td>0.31</td><td>0.74</td><td>0.40</td><td>0.91</td></tr>
               </tbody>
             </table>
@@ -401,11 +401,11 @@
         <div class="story-grid steering">
           <div class="prose">
             <h3>Steering and planning time</h3>
-            <p>Across all three layouts, the Jackal made fewer unnecessary turns with Soft-CEM. The median change in angular velocity between commands was also smaller.</p>
-            <p>Soft-CEM tested 21 candidates per round for five rounds. MonoMPC tested 100 for 20 rounds. On an RTX 3080 laptop, Soft-CEM took <strong>3.5 ms</strong> to plan and MonoMPC took <strong>16 ms</strong>. Depth estimation ran in parallel and took 20 ms.</p>
+            <p>Across all three layouts, the Jackal made fewer unnecessary turns with Differentiable-CEM. The median change in angular velocity between commands was also smaller.</p>
+            <p>Differentiable-CEM tested 21 candidates per round for five rounds. MonoMPC tested 100 for 20 rounds. On an RTX 3080 laptop, Differentiable-CEM took <strong>3.5 ms</strong> to plan and MonoMPC took <strong>16 ms</strong>. Depth estimation ran in parallel and took 20 ms.</p>
           </div>
           <figure class="figure-panel">
-            <img src="static/images/smoothness.png" width="2400" height="1325" alt="Box plots show lower median excess heading variation and angular command variation for Soft-CEM in all three layouts." loading="lazy">
+            <img src="static/images/smoothness.png" width="2400" height="1325" alt="Box plots show lower median excess heading variation and angular command variation for Differentiable-CEM in all three layouts." loading="lazy">
             <figcaption>The plots measure extra turning and changes in angular velocity. Lower values indicate smoother steering.</figcaption>
           </figure>
         </div>
@@ -419,10 +419,10 @@
             </div>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1280 / 720">
-                <div class="video-heading"><h3>Soft-CEM</h3></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/oscillation-soft-cem.jpg" aria-label="Soft-CEM, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/oscillation-soft-cem.jpg" aria-label="Differentiable-CEM, Third person">
                       <source src="static/videos/oscillation-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/oscillation-soft-cem.mp4">Open video</a>
                     </video>
@@ -431,7 +431,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1280" height="720" controls playsinline preload="none" poster="static/images/oscillation-soft-cem-rviz.jpg" aria-label="Soft-CEM, RViz">
+                    <video width="1280" height="720" controls playsinline preload="none" poster="static/images/oscillation-soft-cem-rviz.jpg" aria-label="Differentiable-CEM, RViz">
                       <source src="static/videos/oscillation-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/oscillation-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -472,7 +472,7 @@
         <div class="section-heading">
           <p class="eyebrow">Corridor trials</p>
           <h2>Comparisons with FlowNav and CARE</h2>
-          <p>Soft-CEM recorded a 4% collision rate and averaged 0.80 m/s in these tests. The 7% rate above comes from a separate set of runs against MonoMPC.</p>
+          <p>Differentiable-CEM recorded a 4% collision rate and averaged 0.80 m/s in these tests. The 7% rate above comes from a separate set of runs against MonoMPC.</p>
         </div>
         <div data-tabs data-views>
           <div class="experiment-controls">
@@ -487,14 +487,14 @@
             </div>
           </div>
           <section id="panel-flownav" class="tab-panel" role="tabpanel" aria-labelledby="tab-flownav" tabindex="0">
-            <h3 class="panel-label">Soft-CEM and FlowNav</h3>
-            <p class="tab-intro">FlowNav predicts a path directly from the camera images and estimated depth. Soft-CEM evaluates the clearance of each proposed path before choosing a command.</p>
+            <h3 class="panel-label">Differentiable-CEM and FlowNav</h3>
+            <p class="tab-intro">FlowNav predicts a path directly from the camera images and estimated depth. Differentiable-CEM evaluates the clearance of each proposed path before choosing a command.</p>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1448 / 1776">
-                <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>4%</b> collisions · <b>0.80</b> m/s</span></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>4%</b> collisions · <b>0.80</b> m/s</span></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Soft-CEM · Corridor, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Differentiable-CEM · Corridor, Third person">
                       <source src="static/videos/corridor-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem.mp4">Open video</a>
                     </video>
@@ -503,7 +503,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Soft-CEM · Corridor, RViz">
+                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Corridor, RViz">
                       <source src="static/videos/corridor-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -536,20 +536,20 @@
             <details class="detail-disclosure">
               <summary>FlowNav trajectory comparison</summary>
               <figure class="figure-panel">
-                <img src="static/images/flownav-comparison.png" width="2400" height="1659" alt="Soft-CEM and FlowNav on the corridor course. RViz above, third-person views below." loading="lazy">
-                <figcaption>Soft-CEM on the left and FlowNav on the right. The upper row shows the plans in RViz. <a href="https://arxiv.org/abs/2611.10635">Supplement on arXiv ↗</a></figcaption>
+                <img src="static/images/flownav-comparison.png" width="2400" height="1659" alt="Differentiable-CEM and FlowNav on the corridor course. RViz above, third-person views below." loading="lazy">
+                <figcaption>Differentiable-CEM on the left and FlowNav on the right. The upper row shows the plans in RViz. <a href="https://arxiv.org/abs/2611.10635">Supplement on arXiv ↗</a></figcaption>
               </figure>
             </details>
           </section>
           <section id="panel-care" class="tab-panel" role="tabpanel" aria-labelledby="tab-care" tabindex="0">
-            <h3 class="panel-label">Soft-CEM and CARE</h3>
+            <h3 class="panel-label">Differentiable-CEM and CARE</h3>
             <p class="tab-intro">CARE adjusts a path proposed by NoMaD to steer away from obstacles. In the narrow corridor, depth errors can shift the corrected path toward a box.</p>
             <div class="comparison-grid">
               <figure class="video-card ours" style="--rviz-ratio: 1448 / 1776">
-                <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>4%</b> collisions · <b>0.80</b> m/s</span></div>
+                <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>4%</b> collisions · <b>0.80</b> m/s</span></div>
                 <div class="recording-view" data-kind="third_person">
                   <div class="recording-stage">
-                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Soft-CEM · Corridor, Third person">
+                    <video width="960" height="540" controls playsinline preload="none" poster="static/images/corridor-soft-cem.jpg" aria-label="Differentiable-CEM · Corridor, Third person">
                       <source src="static/videos/corridor-soft-cem.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem.mp4">Open video</a>
                     </video>
@@ -558,7 +558,7 @@
                 </div>
                 <div class="recording-view" data-kind="rviz">
                   <div class="recording-stage">
-                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Soft-CEM · Corridor, RViz">
+                    <video width="1448" height="1776" controls playsinline preload="none" poster="static/images/corridor-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Corridor, RViz">
                       <source src="static/videos/corridor-soft-cem-rviz.mp4" type="video/mp4">
                       <a href="static/videos/corridor-soft-cem-rviz.mp4">Open video</a>
                     </video>
@@ -591,8 +591,8 @@
             <details class="detail-disclosure">
               <summary>CARE trajectory comparison</summary>
               <figure class="figure-panel">
-                <img src="static/images/care-comparison.png" width="2400" height="1673" alt="Soft-CEM and CARE on the corridor course. RViz above, third-person views below." loading="lazy">
-                <figcaption>Soft-CEM on the left and CARE on the right. The upper row shows the plans in RViz. <a href="https://arxiv.org/abs/2611.10635">Supplement on arXiv ↗</a></figcaption>
+                <img src="static/images/care-comparison.png" width="2400" height="1673" alt="Differentiable-CEM and CARE on the corridor course. RViz above, third-person views below." loading="lazy">
+                <figcaption>Differentiable-CEM on the left and CARE on the right. The upper row shows the plans in RViz. <a href="https://arxiv.org/abs/2611.10635">Supplement on arXiv ↗</a></figcaption>
               </figure>
             </details>
           </section>
@@ -617,10 +617,10 @@
         </div>
         <div class="comparison-grid three">
           <figure class="video-card ours" style="--rviz-ratio: 1162 / 1716">
-            <div class="video-heading"><h3>Soft-CEM</h3><span class="rates"><b>9%</b> collisions</span></div>
+            <div class="video-heading"><h3>Differentiable-CEM</h3><span class="rates"><b>9%</b> collisions</span></div>
             <div class="recording-view" data-kind="third_person">
               <div class="recording-stage">
-                <video width="960" height="540" controls playsinline preload="none" poster="static/images/ablation-soft-cem.jpg" aria-label="Soft-CEM · Learned initialization, Third person">
+                <video width="960" height="540" controls playsinline preload="none" poster="static/images/ablation-soft-cem.jpg" aria-label="Differentiable-CEM · Learned initialization, Third person">
                   <source src="static/videos/ablation-soft-cem.mp4" type="video/mp4">
                   <a href="static/videos/ablation-soft-cem.mp4">Open video</a>
                 </video>
@@ -629,7 +629,7 @@
             </div>
             <div class="recording-view" data-kind="rviz">
               <div class="recording-stage">
-                <video width="1162" height="1716" controls playsinline preload="none" poster="static/images/ablation-soft-cem-rviz.jpg" aria-label="Soft-CEM · Learned initialization, RViz">
+                <video width="1162" height="1716" controls playsinline preload="none" poster="static/images/ablation-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Learned initialization, RViz">
                   <source src="static/videos/ablation-soft-cem-rviz.mp4" type="video/mp4">
                   <a href="static/videos/ablation-soft-cem-rviz.mp4">Open video</a>
                 </video>
@@ -686,7 +686,7 @@
         <details class="detail-disclosure">
           <summary>Collision rates and speed measurements</summary>
           <figure class="figure-panel">
-            <img src="static/images/ablation-chart.png" width="2400" height="1004" alt="The ablation study compares collision rates and linear and angular speeds for Soft-CEM, A1 and A2." loading="lazy">
+            <img src="static/images/ablation-chart.png" width="2400" height="1004" alt="The ablation study compares collision rates and linear and angular speeds for Differentiable-CEM, A1 and A2." loading="lazy">
             <figcaption>The ablation course is harder than Grid-Difficult. <a href="https://arxiv.org/abs/2611.10635">Figure 8 on arXiv ↗</a></figcaption>
           </figure>
         </details>
@@ -709,7 +709,7 @@
           </div>
           <div class="recording-view" data-kind="third_person">
             <div class="recording-stage">
-              <video width="960" height="540" controls playsinline preload="none" poster="static/images/bebop-soft-cem.jpg" aria-label="Soft-CEM · Goal (5.08, −5.43), Third person">
+              <video width="960" height="540" controls playsinline preload="none" poster="static/images/bebop-soft-cem.jpg" aria-label="Differentiable-CEM · Goal (5.08, −5.43), Third person">
                 <source src="static/videos/bebop-soft-cem.mp4" type="video/mp4">
                 <a href="static/videos/bebop-soft-cem.mp4">Open video</a>
               </video>
@@ -718,7 +718,7 @@
           </div>
           <div class="recording-view" data-kind="rviz">
             <div class="recording-stage">
-              <video width="1828" height="1530" controls playsinline preload="none" poster="static/images/bebop-soft-cem-rviz.jpg" aria-label="Soft-CEM · Goal (5.08, −5.43), RViz">
+              <video width="1828" height="1530" controls playsinline preload="none" poster="static/images/bebop-soft-cem-rviz.jpg" aria-label="Differentiable-CEM · Goal (5.08, −5.43), RViz">
                 <source src="static/videos/bebop-soft-cem-rviz.mp4" type="video/mp4">
                 <a href="static/videos/bebop-soft-cem-rviz.mp4">Open video</a>
               </video>
@@ -734,7 +734,7 @@
         <div class="prose">
           <p class="eyebrow">Related paper · IEEE RA-L 2026</p>
           <h2>MonoMPC</h2>
-          <p>Our earlier work asked how a robot can judge collision risk from one image when depth estimates are noisy. Soft-CEM extends that model to a sequence of images and learns how to plan from demonstrations.</p>
+          <p>Our earlier work asked how a robot can judge collision risk from one image when depth estimates are noisy. Differentiable-CEM extends that model to a sequence of images and learns how to plan from demonstrations.</p>
           <a class="text-link" href="monompc/index.html">Read the MonoMPC paper and results <svg class="icon icon-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
         </div>
         <a class="related-image" href="monompc/index.html#abstract"><img src="static/images/monompc-teaser.jpg" width="2048" height="1167" loading="lazy" alt="View the MonoMPC and ROS Navigation Stack comparison"></a>
@@ -748,13 +748,13 @@
           <a href="https://arxiv.org/abs/2611.10635"><svg class="icon icon-file" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5 M9 12h6 M9 16h6"/></svg><span>Paper<small>arXiv:2611.10635</small></span></a>
           <a href="https://arxiv.org/abs/2611.10635"><svg class="icon icon-book" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg><span>Supplementary material<small>Included in the arXiv paper</small></span></a>
           <div class="repo-resource">
-            <a href="https://github.com/Basant1861/Soft-CEM" aria-describedby="resource-status"><svg class="icon icon-github" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.15.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.26.45-2.29 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>Basant1861/Soft-CEM <svg class="icon icon-link" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 17 18 6 M8 6h10v10"/></svg></a>
+            <a href="https://github.com/Basant1861/DiffCEM" aria-describedby="resource-status"><svg class="icon icon-github" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.15.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.26.45-2.29 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>Basant1861/Differentiable-CEM <svg class="icon icon-link" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 17 18 6 M8 6h10v10"/></svg></a>
             <small id="resource-status">Code coming soon</small>
           </div>
         </div>
         <div class="citation-block" id="citation">
           <div class="citation-header"><h3>BibTeX</h3><button type="button" class="copy-button" data-copy="bibtex-soft-cem" aria-live="polite">Copy BibTeX</button></div>
-          <pre id="bibtex-soft-cem" tabindex="0">@misc{sharma_softcem,
+          <pre id="bibtex-soft-cem" tabindex="0">@misc{sharma_differentiablecem,
   title = {Model-Based Imitation Learning For Monocular Vision-Based Navigation},
   author = {Sharma, Basant and Jadhav, Prajyot and Kalan, Saqi Hussain
             and Singh, Arun Kumar},
@@ -777,7 +777,7 @@
       <p>Based on the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a> and <a href="https://nerfies.github.io/">Nerfies</a>, with inspiration from <a href="https://de-fm.github.io/">DeFM</a>.<br>
         The site layout and text use <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Research materials retain their own terms.</p>
       <nav class="footer-links" aria-label="Project pages">
-        <a href="index.html">Soft-CEM</a><a href="monompc/index.html">MonoMPC</a><a href="videos/index.html">Videos</a>
+        <a href="index.html">Differentiable-CEM</a><a href="monompc/index.html">MonoMPC</a><a href="videos/index.html">Videos</a>
       </nav>
     </div>
   </footer>

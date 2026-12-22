@@ -1,9 +1,9 @@
-/* Soft-CEM benchmark explorer. Paper values; no external dependencies. */
+/* Compare the navigation trials reported in Table I. */
 (() => {
   'use strict';
 
   const methods = [
-    { name: 'Soft-CEM', className: 'soft-cem' },
+    { name: 'Differentiable-CEM', className: 'ours' },
     { name: 'MonoMPC', className: 'monompc' }
   ];
   // Read Table I directly so the charts and the table use the same values.
@@ -22,7 +22,7 @@
       context: 'Percentage of runs with a collision, over 30 runs per method in each layout.',
       source: 'Table I',
       format: value => `${value}%`,
-      difference: (a, b) => `${b - a} percentage points lower with Soft-CEM`
+      difference: (a, b) => `${b - a} percentage points lower with ${methods[0].name}`
     },
     {
       id: 'speed', label: 'Average speed', spokenUnit: 'meters per second',
@@ -30,7 +30,7 @@
       context: 'Mean linear speed across the same trials. Each run has equal weight.',
       source: 'Table I',
       format: value => `${value.toFixed(2)} m/s`,
-      difference: (a, b) => `${(a - b).toFixed(2)} m/s faster with Soft-CEM`
+      difference: (a, b) => `${(a - b).toFixed(2)} m/s faster with ${methods[0].name}`
     },
     {
       id: 'planning', label: 'Planning time', spokenUnit: 'milliseconds',
@@ -39,7 +39,7 @@
       context: 'Planner time excludes the 20 ms spent estimating depth in parallel.',
       source: 'Supplement · Timing',
       format: value => `${value} ms`,
-      difference: (a, b) => `${b - a} ms less per plan with Soft-CEM`
+      difference: (a, b) => `${b - a} ms less per plan with ${methods[0].name}`
     }
   ];
 
@@ -137,6 +137,6 @@
   root.replaceChildren(controls, ...panels);
   root.className = 'benchmark-explorer';
   root.setAttribute('role', 'region');
-  root.setAttribute('aria-label', 'Soft-CEM and MonoMPC results');
+  root.setAttribute('aria-label', `${methods[0].name} and ${methods[1].name} results`);
   root.setAttribute('data-tabs', '');
 })();

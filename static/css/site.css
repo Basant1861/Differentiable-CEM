@@ -124,6 +124,7 @@ sup { font-size: .68em; font-weight: 500; vertical-align: super; }
 }
 .nav-wrap a { text-decoration: none; }
 .brand { color: var(--ink); font-size: 21px; font-weight: 700; gap: 10px; letter-spacing: -.05em; }
+.brand, .repo-link, .project-switcher summary { white-space: nowrap; }
 .nav-links, .nav-actions { gap: clamp(16px, 2.2vw, 32px); }
 .nav-links a { color: var(--body); padding-block: 10px; }
 .nav-links a[aria-current], .nav-wrap a:hover, .nav-actions summary:hover { color: var(--accent); }
@@ -190,7 +191,12 @@ summary::-webkit-details-marker { display: none; }
   border-radius: 50%;
   background: currentColor;
 }
+.hero-copy { min-width: 0; container-type: inline-size; }
 .hero-copy h1 { line-height: 1.06; }
+.hero-copy .method-title {
+  font-size: clamp(32px, 4.2vw, 56px);
+  font-size: min(11.5cqi, 74px);
+}
 .paper-subtitle {
   margin-top: 16px;
   color: var(--ink);
@@ -851,10 +857,13 @@ summary::-webkit-details-marker { display: none; }
   .nav-actions { gap: 12px; }
   .repo-link { padding-left: 12px; }
   .story-grid { gap: 34px; }
+  .three .video-heading { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 1000px) {
-  .nav-wrap { width: calc(100% - 44px); }
-  .nav-links { gap: 14px; }
+  .nav-wrap { width: calc(100% - 44px); column-gap: 12px; }
+  .nav-links { gap: 12px; }
+  .brand { font-size: 18px; gap: 7px; }
+  .brand img { width: 28px; }
   .hero-grid { gap: 28px; }
   .action { padding-inline: 12px; font-size: 13px; }
   .tabs-bar button { font-size: 15px; }
@@ -869,7 +878,7 @@ summary::-webkit-details-marker { display: none; }
   .nav-links { order: 3; flex-basis: 100%; padding-bottom: 12px; flex-wrap: wrap; }
   .project-switcher { position: static; }
   .project-menu { top: calc(100% + 6px); right: var(--gutter); }
-  .hero-grid { grid-template-columns: 1fr; max-width: 710px; gap: 36px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); max-width: 710px; gap: 36px; }
   .hero-copy { text-align: center; }
   .hero-copy :is(.status, .resource-links, .authors) { justify-content: center; }
   .hero-copy h1 { font-size: clamp(52px, 8.6vw, 75px); }
@@ -882,7 +891,7 @@ summary::-webkit-details-marker { display: none; }
   .story-grid, .subsidiary .story-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .story-grid .related-image, .flight { width: min(100%, 620px); margin-inline: auto; }
   .comparison-grid, .comparison-grid.three { gap: 16px; }
-  .three .video-heading { flex-direction: column; align-items: flex-start; }
+  .video-heading { flex-direction: column; align-items: flex-start; }
   .video-heading h3 { font-size: 19px; }
   .rates { font-size: 13px; }
   .resource-list { grid-template-columns: 1fr 1fr; }
@@ -890,8 +899,6 @@ summary::-webkit-details-marker { display: none; }
 }
 @media (max-width: 680px) {
   :root { --radius: 11px; --page-pad: 52px; }
-  .brand { font-size: 18px; gap: 7px; }
-  .brand img { width: 28px; }
   .metrics-strip {
     grid-template-columns: minmax(0, 1fr);
     gap: 18px;
@@ -912,7 +919,7 @@ summary::-webkit-details-marker { display: none; }
   .section-heading, .heading-row { margin-bottom: 24px; }
   .heading-row .section-heading { margin: 0; }
   .comparison-grid, .comparison-grid.three, .explanation-grid, .resource-list { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .three .video-heading { flex-direction: row; align-items: center; }
+  .video-heading, .three .video-heading { flex-direction: row; align-items: center; }
   .method-explorer, .steering { margin-top: 32px; }
   #results .tab-panel, #baselines .tab-panel { scroll-margin-top: 220px; }
   .experiment-controls { gap: 16px; }
@@ -964,6 +971,14 @@ summary::-webkit-details-marker { display: none; }
   .chapters a { font-size: 12px; padding-top: 8px; }
   .chapters a span { font-size: 11px; }
 }
+@media (max-width: 479px) {
+  .nav-wrap { column-gap: 0; }
+  .nav-actions { flex: 1; }
+  .project-switcher { margin-right: auto; }
+  .project-switcher summary { min-width: 32px; justify-content: center; gap: 0; }
+  .project-switcher summary span { display: none; }
+  .project-switcher .icon-chevron { width: 18px; height: 18px; }
+}
 @media (max-width: 410px) {
   .nav-wrap { width: calc(100% - 22px); }
   .nav-actions { gap: 6px; }
@@ -976,7 +991,7 @@ summary::-webkit-details-marker { display: none; }
 }
 @media (max-width: 365px) {
   :root { --gutter: 15px; }
-  .nav-actions { font-size: 12px; }
+  .nav-actions { font-size: 12px; gap: 4px; }
   .brand img { display: none; }
   .nav-actions .repo-link small { font-size: 9px; }
   .action .icon { display: none; }
