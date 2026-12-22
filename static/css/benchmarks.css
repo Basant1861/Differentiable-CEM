@@ -1,0 +1,118 @@
+/* Every pair of bars shares the scale of the selected metric. */
+.benchmark-cards, .chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+  margin: 30px 0 24px;
+  font-variant-numeric: tabular-nums;
+}
+.benchmark-panel--planning .benchmark-cards { grid-template-columns: minmax(0, 1fr); }
+.benchmark-scene, .bar-chart h3 {
+  font-size: 19px;
+  letter-spacing: -.025em;
+  margin-bottom: 14px;
+}
+.benchmark-row, .bar-row {
+  --bar-color: var(--accent);
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  min-height: 38px;
+  position: relative;
+  color: var(--body);
+}
+.benchmark-row--monompc { --bar-color: var(--compare); }
+.benchmark-panel--speed .benchmark-row, .benchmark-panel--planning .benchmark-row {
+  grid-template-columns: 76px minmax(0, 1fr) 75px;
+}
+.benchmark-track, .bar-track {
+  height: 13px;
+  background: #e8edf5;
+  border-radius: 3px;
+  position: relative;
+}
+.benchmark-track::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgb(29 53 89 / 18%);
+}
+.benchmark-fill, .bar-fill {
+  display: block;
+  background: var(--bar-color);
+  height: 100%;
+  border-radius: 3px;
+  transform-origin: left center;
+}
+.bar-fill.baseline { background: var(--compare); }
+@media (prefers-reduced-motion: no-preference) {
+  .benchmark-fill { animation: grow .25s ease-out both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
+.benchmark-value, .bar-value {
+  color: var(--ink);
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.benchmark-axis {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 56px 0 88px;
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+  position: relative;
+}
+.benchmark-axis span:nth-child(2) { position: absolute; left: 50%; transform: translateX(-50%); }
+.benchmark-panel--speed .benchmark-axis, .benchmark-panel--planning .benchmark-axis { margin-right: 87px; }
+.benchmark-tooltip {
+  visibility: hidden;
+  position: absolute;
+  width: max-content;
+  max-width: 100%;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  padding: 8px 13px;
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  line-height: 1.45;
+  z-index: 1;
+  pointer-events: none;
+}
+.benchmark-row:is(:hover, :focus):not(.is-tooltip-dismissed) .benchmark-tooltip { visibility: visible; }
+.benchmark-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.benchmark-source { font-weight: 500; }
+@media (max-width: 1050px) {
+  .benchmark-cards, .chart-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .benchmark-scene, .bar-chart h3 { margin-bottom: 6px; font-size: 17px; }
+  .benchmark-row, .bar-row { min-height: 32px; }
+  .benchmark-axis { margin-top: 3px; }
+  .benchmark-footer { font-size: 13px; }
+}
+@media (max-width: 480px) {
+  .benchmark-row, .bar-row { font-size: 13px; gap: 8px; grid-template-columns: 69px minmax(0, 1fr) 35px; }
+  .benchmark-panel--speed .benchmark-row, .benchmark-panel--planning .benchmark-row {
+    grid-template-columns: 69px minmax(0, 1fr) 69px;
+  }
+  .benchmark-axis { margin-inline: 77px 43px; font-size: 11px; }
+  .benchmark-panel--speed .benchmark-axis, .benchmark-panel--planning .benchmark-axis { margin-right: 77px; }
+}
